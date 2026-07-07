@@ -1,7 +1,20 @@
-echo "# MIS_Inbound_Operations" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/ghanistkhanna-alt/MIS_Inbound_Operations.git
-git push -u origin main
+MIS_Inbound_Operations/
+│
+├── app.py
+├── requirements.txt
+├── config.py
+├── utils.py
+│
+├── pages/
+│   ├── Dashboard.py
+│   ├── Team Performance.py
+│   ├── Agent Performance.py
+│   ├── Staffing Calculator.py
+│
+├── assets/
+│   ├── logo.png
+│
+├── data/
+│   └── sample.xlsx
+│
+└── README.md
